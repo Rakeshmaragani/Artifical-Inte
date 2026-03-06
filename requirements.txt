@@ -1,0 +1,5 @@
+Django==3.2.25
+pandas
+scikit-learn
+xlwt
+numpy
